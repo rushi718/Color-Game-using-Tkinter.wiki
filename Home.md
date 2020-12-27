@@ -1,5 +1,5 @@
 # Welcome to the Color-Game-using-Tkinter wiki!
-## Color Game with GUI in Python using Tkinter
+
 ## Prerequisite for Color Game with GUI in Python using Tkinter:
 
 * Basic Knowledge about Tkinter
